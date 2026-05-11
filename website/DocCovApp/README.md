@@ -1,6 +1,8 @@
-# DocCov
+# DocCov (source)
 
 Browser-based converter: PDF pages and common images to JPEG / WebP / PNG, with resize and quality controls. Processing runs locally in your browser (suitable for static hosting).
+
+Source lives in **`DocCovApp/`**. Production static files are written to **`../DocCov/`** (next to `index.html`) when you run `npm run build`, so static hosts and Cloudflare Workers can serve **`/DocCov/`** without extra copy steps.
 
 ## Requirements
 
@@ -9,7 +11,7 @@ Browser-based converter: PDF pages and common images to JPEG / WebP / PNG, with 
 ## Setup
 
 ```bash
-cd DocCov
+cd website/DocCovApp
 npm install
 npm run dev
 ```
@@ -19,12 +21,13 @@ Open the URL shown in the terminal. With the default config, the app is served u
 ## Production build
 
 ```bash
+cd website/DocCovApp
 npm run build
 ```
 
-Deploy **everything inside `dist`** into a folder named **`DocCov`** next to your existing site root `index.html`, so the app is available at **`https://your-domain/DocCov/`** (and `https://your-domain/DocCov/index.html`).
+This refreshes **`website/DocCov/`** (`index.html` plus `assets/`). Commit that folder when you deploy from the repo so production never serves the dev `index.html` (the one that points at `/src/main.tsx`).
 
-To use a different path, change `base` in `vite.config.ts` to match (for example `"/tools/converter/"`) and rebuild.
+To use a different URL path, change `base` in `vite.config.ts` and `build.outDir` if you rename the output folder, then rebuild.
 
 On your main site, add a normal link, for example: `<a href="/DocCov/">DocCov</a>`.
 
