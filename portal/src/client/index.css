@@ -1,0 +1,53 @@
+@import "tailwindcss";
+
+:root {
+  --brand-primary: #1B4332;
+  --brand-accent: #B45309;
+  --brand-soft: rgba(27, 67, 50, 0.1);
+  --brand-soft-border: rgba(27, 67, 50, 0.22);
+  --font-heading: 'Outfit', ui-sans-serif, system-ui, sans-serif;
+  --font-body: 'Inter', ui-sans-serif, system-ui, sans-serif;
+}
+
+body {
+  font-family: var(--font-body);
+  background-color: #F6F5F0;
+  color: #1C1917;
+}
+
+h1, h2, h3, .font-heading {
+  font-family: var(--font-heading);
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.bg-brand {
+  background-color: var(--brand-primary);
+}
+
+.text-brand {
+  color: var(--brand-primary);
+}
+
+.bg-brand-soft {
+  background-color: var(--brand-soft);
+  color: var(--brand-primary);
+}
+
+.border-brand-soft {
+  border-color: var(--brand-soft-border);
+}
+
+.bg-accent {
+  background-color: var(--brand-accent);
+}
+
+.hide-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.hide-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}

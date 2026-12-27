@@ -1,0 +1,50 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "business-trading-portal",
+  "main": "src/worker/index.ts",
+  "compatibility_date": "2025-03-01",
+  "compatibility_flags": ["nodejs_compat"],
+  "workers_dev": false,
+  "assets": {
+    "directory": "./dist/client",
+    "binding": "ASSETS",
+    "not_found_handling": "single-page-application",
+    "run_worker_first": ["/api/*", "/manifest.webmanifest"]
+  },
+  "observability": {
+    "enabled": true,
+    "logs": {
+      "enabled": true,
+      "head_sampling_rate": 1
+    },
+    "traces": {
+      "enabled": true,
+      "head_sampling_rate": 0.1
+    }
+  },
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "business-portal-db",
+      "database_id": "2142c426-e608-4fec-ac68-19e99237cfb2",
+      "migrations_dir": "migrations"
+    }
+  ],
+  "r2_buckets": [
+    {
+      "binding": "RECEIPTS",
+      "bucket_name": "business-portal-receipts"
+    }
+  ],
+  "routes": [
+    {
+      "pattern": "app.spiceflowinternational.com",
+      "custom_domain": true
+    }
+  ],
+  "vars": {
+    "CF_ACCESS_TEAM_DOMAIN": "purple-unit-c352.cloudflareaccess.com",
+    "CF_ACCESS_AUD": "5e45277a1fa40ef732e6e5a908bd8f01349036e292556b5a34afb169920eb929",
+    "ALLOWED_EMAIL": "ganeshravikumar@gmail.com"
+  }
+}

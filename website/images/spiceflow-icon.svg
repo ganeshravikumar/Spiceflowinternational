@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="none">
+  <rect width="256" height="256" rx="56" fill="#1B4332"/>
+  <rect x="14" y="14" width="228" height="228" rx="44" stroke="#D97706" stroke-opacity="0.35" stroke-width="4"/>
+  <!-- Stylized Cardamom Pod + Flowing S-Wave -->
+  <path d="M178 58C132 58 84 86 74 140C68 172 86 198 118 198C158 198 188 164 188 116C188 92 184 72 178 58Z" fill="#2D6A4F"/>
+  <path d="M178 58C136 74 106 106 86 156C82 166 78 182 76 196" stroke="#F59E0B" stroke-width="10" stroke-linecap="round"/>
+  <!-- Flowing Aroma / Trade Ribbon -->
+  <path d="M74 126C96 102 128 106 144 128C160 150 184 150 198 128" stroke="#FEF3C7" stroke-width="11" stroke-linecap="round"/>
+  <path d="M88 158C110 138 136 142 152 160C164 174 180 174 192 162" stroke="#D97706" stroke-width="8" stroke-linecap="round"/>
+  <!-- Small Spice Seed Accent -->
+  <circle cx="176" cy="60" r="8" fill="#F59E0B"/>
+</svg>

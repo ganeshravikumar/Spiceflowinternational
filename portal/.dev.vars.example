@@ -1,0 +1,3 @@
+# Copy this file to .dev.vars for local development only (never committed to git)
+LOCAL_DEV_AUTH_BYPASS=true
+LOCAL_DEV_USER_EMAIL=owner@localhost.dev
